@@ -1,0 +1,45 @@
+# Compiled output
+dist/
+out-tsc/
+tmp/
+
+# Node
+node_modules/
+*.log
+
+# Tests and reports
+coverage/
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+
+# Angular
+.angular/cache/
+
+# Editors
+.idea/
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+
+# Claude Code (local only)
+.claude/settings.local.json
+.claude/scheduled_tasks.lock
+
+# Local documentation: master plan, domain model, notes (not versioned)
+docs/
+
+# Impeccable working files (local only; PRODUCT.md and DESIGN.md at the root are versioned)
+.impeccable/
+
+# Local diagrams generated with archify
+.archify/
+
+# Environment, secrets and Wrangler local state
+.env
+.env.*
+!.env.example
+.dev.vars
+.wrangler/
+.DS_Store
