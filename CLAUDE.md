@@ -14,6 +14,20 @@ Code, and delivery evidence from GitHub. Angular 22 PWA + Hono on Cloudflare Wor
    `DESIGN.md` will record the visual system. Use the impeccable skill for every visual decision;
    its working files in `.impeccable/` are local only.
 
+## Workspace
+
+pnpm 12 monorepo (`corepack enable pnpm`), Node 24.
+
+- `apps/web`: Angular 22 SPA, Tailwind v4 with the Graphite & Signal tokens in `src/styles.css`,
+  i18n in `src/app/core/i18n` (typed `Messages`, `es.ts` and `en.ts`, one lazy chunk per language).
+- `apps/api`: Hono on a Worker; serves `/api/*` and the web build as static assets (`wrangler.jsonc`).
+- `packages/contracts`: Zod schemas shared by web and API. Import `* as z from 'zod/mini'` so the
+  web bundle stays small.
+- Create other packages when their phase arrives (plan §11.3); no empty directories.
+
+Commands: `pnpm dev:api` (Worker on :8787) with `pnpm dev:web` (proxies `/api`), `pnpm check`
+(format, lint, typecheck, tests, build: the same as CI).
+
 ## Language
 
 - Code, identifiers, comments, test names, commit messages and `.claude/` are in English.

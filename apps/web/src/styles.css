@@ -1,0 +1,43 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/inter';
+@import '@fontsource-variable/jetbrains-mono';
+
+/* Graphite & Signal (DESIGN.md). Lime is reserved for actions. */
+@theme {
+  --color-bg: #111720;
+  --color-bg-deep: #0b1017;
+  --color-surface: #1a222e;
+  --color-surface-alt: #283647;
+  --color-surface-hover: #1f2937;
+  --color-border: #2c3848;
+  --color-border-strong: #384658;
+  --color-text: #edf1f5;
+  --color-text-muted: #9caaba;
+  --color-text-faint: #8e9bad;
+  --color-accent: #b5e48c;
+  --color-accent-hover: #95c96c;
+  --color-on-accent: #111720;
+  --color-backlog: #8290a3;
+  --color-todo: #7fa9f5;
+  --color-progress: #e7b86a;
+  --color-review: #b39af5;
+  --color-done: #65c99a;
+  --color-cancelled: #a47880;
+  --color-error: #f07878;
+  --color-running: #67d5dc;
+
+  --font-sans: 'Inter Variable', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono Variable', ui-monospace, monospace;
+
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 10px;
+}
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  @apply bg-bg font-sans text-text antialiased;
+}
