@@ -43,3 +43,6 @@ docs/
 .dev.vars
 .wrangler/
 .DS_Store
+
+# Phase 0 throwaway experiments
+spikes/
